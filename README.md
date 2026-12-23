@@ -319,11 +319,13 @@ app.listen(3000, () => console.log("http://localhost:3000/e-commerce.html"));
 
 ## ☁️ Deployment
 
+🌍 **Live site:** https://syed-muhammad-tayyab.github.io/brand-tectix-ecommerce/
+
 <div align="center">
 
 | Platform | Steps |
 |---|---|
-| **GitHub Pages** | Settings → Pages → Deploy from branch → `main` / root |
+| **GitHub Pages** | Settings → Pages → Source → **GitHub Actions**; every push to `main` then deploys through [`pages.yml`](.github/workflows/pages.yml) |
 | **Netlify** | Drag the folder into Netlify Drop, or connect the repo with no build command |
 | **Vercel** | Import the repo → Framework: *Other* → Output directory: `.` |
 
